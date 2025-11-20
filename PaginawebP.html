@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Información sobre la contaminación ambiental, sus causas, consecuencias y cómo reducirla.">
+  <title>Contaminación del Medio Ambiente</title>
+  <style>
+    /* Estilos generales */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f4f6f7;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #2e7d32, #66bb6a);
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #388e3c;
+      padding: 10px 0;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #c8e6c9;
+    }
+
+    section {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #2e7d32;
+      border-bottom: 2px solid #a5d6a7;
+      padding-bottom: 5px;
+    }
+
+    .contenedor-imagen {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .contenedor-imagen img {
+      max-width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 30px;
+    }
+
+    .boton {
+      display: inline-block;
+      background-color: #66bb6a;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .boton:hover {
+      background-color: #43a047;
+    }
+
+    .tips {
+      background-color: #e8f5e9;
+      border-left: 5px solid #43a047;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Contaminación del Medio Ambiente</h1>
+    <p>Aprende sobre sus causas, consecuencias y cómo podemos combatirla</p>
+  </header>
+
+  <nav>
+    <a href="#causas">Causas</a>
+    <a href="#consecuencias">Consecuencias</a>
+    <a href="#soluciones">Soluciones</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="introduccion">
+    <h2>¿Qué es la contaminación ambiental?</h2>
+    <p>La contaminación ambiental es la presencia de sustancias dañinas en el entorno que afectan negativamente la salud de los seres vivos y el equilibrio natural del planeta. Estas sustancias pueden ser químicas, físicas o biológicas y provienen principalmente de actividades humanas.</p>
+
+    <div class="contenedor-imagen">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Air_pollution_-_traffic_-_Beijing%2C_China_-_DSC04159.jpg" alt="Contaminación del aire">
+    </div>
+  </section>
+
+  <section id="causas">
+    <h2>Causas de la contaminación</h2>
+    <ul>
+      <li>Emisiones de gases tóxicos por vehículos y fábricas.</li>
+      <li>Deforestación y quema de bosques.</li>
+      <li>Desechos industriales y domésticos arrojados al agua y suelo.</li>
+      <li>Uso excesivo de plásticos y materiales no biodegradables.</li>
+      <li>Uso indiscriminado de productos químicos y pesticidas.</li>
+    </ul>
+  </section>
+
+  <section id="consecuencias">
+    <h2>Consecuencias</h2>
+    <p>La contaminación tiene graves efectos sobre la salud y el ecosistema. Algunos ejemplos son:</p>
+    <ul>
+      <li>Problemas respiratorios y enfermedades crónicas en humanos.</li>
+      <li>Contaminación del agua potable y pérdida de biodiversidad.</li>
+      <li>Cambio climático y aumento del efecto invernadero.</li>
+      <li>Degradación de suelos fértiles y desertificación.</li>
+    </ul>
+  </section>
+
+  <section id="soluciones">
+    <h2>Soluciones y acciones que podemos tomar</h2>
+    <p>Combatir la contaminación requiere el compromiso de todos. Aquí algunas acciones sencillas que pueden marcar la diferencia:</p>
+
+    <div class="tips">
+      <ul>
+        <li>Recicla, reutiliza y reduce el consumo de plásticos.</li>
+        <li>Usa transporte público, bicicleta o camina cuando sea posible.</li>
+        <li>Planta árboles y apoya campañas de reforestación.</li>
+        <li>Evita productos con químicos dañinos para el ambiente.</li>
+        <li>Promueve la educación ambiental en tu comunidad.</li>
+      </ul>
+    </div>
+
+    <p style="text-align:center;">
+      <a href="#contacto" class="boton">¡Únete a la causa!</a>
+    </p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Si quieres obtener más información o participar en actividades ecológicas, contáctanos:</p>
+    <form onsubmit="enviarFormulario(event)">
+      <label>Nombre:</label><br>
+      <input type="text" id="nombre" required><br><br>
+      <label>Email:</label><br>
+      <input type="email" id="email" required><br><br>
+      <label>Mensaje:</label><br>
+      <textarea id="mensaje" rows="4" required></textarea><br><br>
+      <button type="submit" class="boton">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Conciencia Verde | Cuidemos nuestro planeta</p>
+  </footer>
+
+  <script>
+    function enviarFormulario(event) {
+      event.preventDefault();
+      const nombre = document.getElementById("nombre").value;
+      alert(`Gracias por tu mensaje, ${nombre}. ¡Tu compromiso con el planeta cuenta! 🌱`);
+    }
+  </script>
+
+</body>
+</html>
